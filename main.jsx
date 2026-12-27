@@ -90,7 +90,7 @@ function App(){
      if(be)throw be;setBookings(data||[]);
    }catch(e){setAdminError(e.message)}finally{setBusy(false)}
  }
- useEffect(()=>{if(page==='dashboard'&&session)loadPlayerBookings();},[page,session]);
+ useEffect(()=>{if(session)loadPlayerBookings();else setUserBookings([]);},[session]);
  async function adminAction(action,data={}){
    setBusy(true);setAdminError('');
    try{await callApi(action,data,session.access_token);await refresh();await loadAdmin();}
