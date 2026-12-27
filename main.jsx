@@ -27,7 +27,7 @@ function App(){
  const [page,setPage]=useState(location.pathname==='/admin'?'admin':location.pathname==='/login'?'login':location.pathname==='/signup'?'signup':location.pathname==='/dashboard'?'dashboard':'home');
  const [slots,setSlots]=useState(defaultSlots),[paused,setPaused]=useState(true),[loading,setLoading]=useState(true);
  const [team,setTeam]=useState(''),[email,setEmail]=useState(''),[captain,setCaptain]=useState(''),[chosen,setChosen]=useState(null),[notice,setNotice]=useState('');
- const [session,setSession]=useState(null),[authEmail,setAuthEmail]=useState(''),[authPassword,setAuthPassword]=useState(''),[userBookings,setUserBookings]=useState([]),[authMessage,setAuthMessage]=useState(''),[adminEmail,setAdminEmail]=useState(''),[password,setPassword]=useState('');
+ const [session,setSession]=useState(null),[authReady,setAuthReady]=useState(false),[authEmail,setAuthEmail]=useState(''),[authPassword,setAuthPassword]=useState(''),[userBookings,setUserBookings]=useState([]),[authMessage,setAuthMessage]=useState(''),[adminEmail,setAdminEmail]=useState(''),[password,setPassword]=useState('');
  const [bookings,setBookings]=useState([]),[busy,setBusy]=useState(false),[secrets,setSecrets]=useState({});
  const [newSlot,setNewSlot]=useState('');
  const [adminError,setAdminError]=useState('');
