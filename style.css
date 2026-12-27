@@ -11,3 +11,8 @@
 .slot-capacity{display:inline-flex;align-items:center;justify-content:center;margin:-3px 0 9px;padding:4px 9px;border:1px solid #49365d;border-radius:6px;background:#21172e;color:#d7bdff;font:800 12px 'Barlow Condensed';letter-spacing:.6px}.slot-card:disabled .slot-capacity{color:#ffb0b8;border-color:#633440;background:#2b1820}
 
 .panel-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.panel-actions .danger-btn:disabled{opacity:.5;cursor:not-allowed}@media(max-width:520px){.panel-head{align-items:flex-start;flex-wrap:wrap}.panel-actions{width:100%}.panel-actions .danger-btn{flex:1}}
+
+.reset-slot-btn{color:#f0b84b;border:1px solid rgba(240,184,75,.35);}
+.reset-slot-btn:disabled{opacity:.55;cursor:wait;}
+.reset-slot-btn .spin{animation:void-spin .8s linear infinite;}
+@keyframes void-spin{to{transform:rotate(360deg)}}
